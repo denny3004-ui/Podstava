@@ -66,4 +66,4 @@ for(const type of ['gesturestart','gesturechange','gestureend','dblclick','conte
 const gameplayTouch=e=>e.target.closest && e.target.closest('#pad,#actions');
 for(const type of ['touchstart','touchmove']) document.addEventListener(type,e=>{if((e.touches.length>1||gameplayTouch(e))&&e.cancelable)e.preventDefault()},{passive:false,capture:true});
 let lastTap=0;document.addEventListener('touchend',e=>{const now=performance.now();if(gameplayTouch(e)&&e.cancelable)e.preventDefault();lastTap=now},{passive:false,capture:true});
-</script><script type="module" src="./network.js?v=252"></script></html>
+</script><script type="module" src="./network.js?v=252b"></script></html>
